@@ -1,6 +1,20 @@
 {
   "app": {
-    "signingConfigs": [],
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "C:\\Users\\Admin\\.ohos\\config\\default_crossing-chasm_OLD3JBvY_h4NGv8_KjoDT7MEZDVw-LJ8DT8TfYeYKHU=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001B6DAF52598788EB50B672F6448A2C63324093F0B526FEAF55F319F8F29E1C81BA88309B066C0EC6",
+          "profile": "C:\\Users\\Admin\\.ohos\\config\\default_crossing-chasm_OLD3JBvY_h4NGv8_KjoDT7MEZDVw-LJ8DT8TfYeYKHU=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:\\Users\\Admin\\.ohos\\config\\default_crossing-chasm_OLD3JBvY_h4NGv8_KjoDT7MEZDVw-LJ8DT8TfYeYKHU=.p12",
+          "storePassword": "0000001BAF57E9DA16094698A1BCE6CD1888D36A1A68C419053EDF25494FDE8F52AEFCAFA945A513F87412"
+        }
+      }
+    ],
     "products": [
       {
         "name": "default",
