@@ -1,6 +1,5 @@
 import { webview } from "@kit.ArkWeb";
 import { CodePreviewParams } from "../interfaces/Common";
-import Logger from "../utils/Logger";
 
 
 @Builder

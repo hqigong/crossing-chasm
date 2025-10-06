@@ -19,6 +19,16 @@
 			"name": "MiShop",
 			"pageSourceFile": "src/main/ets/pages/MiShop.ets",
 			"buildFunction": "MiShopPageBuilder"
+		},
+		{
+			"name": "ArkWeb",
+			"pageSourceFile": "src/main/ets/pages/ArkWebPage.ets",
+			"buildFunction": "ArkWebPageBuilder"
+		},
+		{
+			"name": "WebView",
+			"pageSourceFile": "src/main/ets/pages/WebViewPage.ets",
+			"buildFunction": "WebViewPageBuilder"
 		}
 	]
 }
