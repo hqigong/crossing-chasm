@@ -5,13 +5,13 @@
         "name": "default",
         "type": "HarmonyOS",
         "material": {
-          "certpath": "C:\\Users\\Admin\\.ohos\\config\\default_crossing-chasm_OLD3JBvY_h4NGv8_KjoDT7MEZDVw-LJ8DT8TfYeYKHU=.cer",
+          "certpath": "/Users/hinjin/.ohos/config/default_crossing_chasm_A8nHZmnQG7uGzkCiCFm6hcxb_24aCImh-uShzUH1feg=.cer",
           "keyAlias": "debugKey",
-          "keyPassword": "0000001B6DAF52598788EB50B672F6448A2C63324093F0B526FEAF55F319F8F29E1C81BA88309B066C0EC6",
-          "profile": "C:\\Users\\Admin\\.ohos\\config\\default_crossing-chasm_OLD3JBvY_h4NGv8_KjoDT7MEZDVw-LJ8DT8TfYeYKHU=.p7b",
+          "keyPassword": "0000001BCEB885C59FD735B5C4E40C0B0ADCEA33ED95C3E43AAFCA595E4E286E355BE674F8F75CFA452C3F",
+          "profile": "/Users/hinjin/.ohos/config/default_crossing_chasm_A8nHZmnQG7uGzkCiCFm6hcxb_24aCImh-uShzUH1feg=.p7b",
           "signAlg": "SHA256withECDSA",
-          "storeFile": "C:\\Users\\Admin\\.ohos\\config\\default_crossing-chasm_OLD3JBvY_h4NGv8_KjoDT7MEZDVw-LJ8DT8TfYeYKHU=.p12",
-          "storePassword": "0000001BAF57E9DA16094698A1BCE6CD1888D36A1A68C419053EDF25494FDE8F52AEFCAFA945A513F87412"
+          "storeFile": "/Users/hinjin/.ohos/config/default_crossing_chasm_A8nHZmnQG7uGzkCiCFm6hcxb_24aCImh-uShzUH1feg=.p12",
+          "storePassword": "0000001B2DD3D9522E881D6FB70B843633438808D041F9D32BEEBDBAF06AF68BBA0DF87BCE8A5A0635FDCE"
         }
       }
     ],

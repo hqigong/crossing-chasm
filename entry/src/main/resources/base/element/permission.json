@@ -1,0 +1,13 @@
+{
+  "string": [
+    {
+      "name": "INTERNET",
+      "value": "用于请求网络数据"
+    },
+	{
+	  "name": "MICROPHONE",
+	  "value": "用于录制您的声音"
+	}
+
+  ]
+}

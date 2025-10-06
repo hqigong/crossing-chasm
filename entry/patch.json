@@ -1,0 +1,11 @@
+{
+  "app": {
+    "bundleName": "com.hongqigong.crossing_chasm",
+    "patchVersionCode": 2000141,
+    "versionCode": 1000000
+  },
+  "module": {
+    "name": "entry",
+    "type": "hotreload"
+  }
+}

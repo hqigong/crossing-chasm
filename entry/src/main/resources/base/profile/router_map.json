@@ -1,0 +1,24 @@
+{
+	"routerMap" : [
+		{
+			"name" : "RouterAndNavigation",
+			"pageSourceFile"  : "src/main/ets/pages/RouterAndNavigationPage.ets",
+			"buildFunction" : "RouterAndNavigationBuilder"
+		},
+		{
+			"name" : "NetworkData",
+			"pageSourceFile"  : "src/main/ets/pages/NetworkPage.ets",
+			"buildFunction" : "NetworkPageBuilder"
+		},
+		{
+			"name": "CodePreview",
+			"pageSourceFile": "src/main/ets/pages/CodePreviewPage.ets",
+			"buildFunction" : "CodePreviewPageBuilder"
+		},
+		{
+			"name": "MiShop",
+			"pageSourceFile": "src/main/ets/pages/MiShop.ets",
+			"buildFunction": "MiShopPageBuilder"
+		}
+	]
+}
